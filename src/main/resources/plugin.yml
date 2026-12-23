@@ -33,3 +33,28 @@ commands:
     description: Unlocks the held item
     permission: tweaks.unlock
     usage: /unlock
+
+  craft:
+    description: Opens the crafting workbench menu
+    permission: tweaks.craft
+    usage: /craft
+
+  homes:
+    description: Lists player homes
+    permission: tweaks.homes
+    usage: /homes
+
+  home:
+    description: Teleports the player to the specified home
+    permission: tweaks.home
+    usage: /home <home>
+
+  sethome:
+    description: Saves a new home
+    permission: tweaks.sethome
+    usage: /sethome <home>
+
+  delhome:
+    description: Removes the specified home
+    permission: tweaks.delhome
+    usage: /delhome <home>

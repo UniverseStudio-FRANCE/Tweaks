@@ -41,3 +41,44 @@ ___
 > **Permissions**
 > - tweaks.unlock
 > - tweaks.*
+
+___
+```sh
+/craft #Opens the crafting workbench menu
+```
+> **Permissions**
+> - tweaks.craft
+> - tweaks.*
+
+___
+```sh
+/homes #Lists player homes
+```
+> **Permissions**
+> - tweaks.homes
+> - tweaks.*
+
+___
+```sh
+/home <home> #Teleports the player to the specified home
+```
+> **Permissions**
+> - tweaks.home
+> - tweaks.*
+
+___
+```sh
+/sethome <home> #Saves a new home
+```
+> **Permissions**
+> - tweaks.sethome
+> - tweaks.*
+
+___
+```sh
+/delhome <home> #Removes the specified home
+```
+> **Permissions**
+> - tweaks.delhome
+> - tweaks.*
+

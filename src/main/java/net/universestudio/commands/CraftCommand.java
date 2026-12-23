@@ -1,7 +1,6 @@
-﻿package net.universestudio.commands;
+package net.universestudio.commands;
 
 import com.mojang.brigadier.Command;
-import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.tree.LiteralCommandNode;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
@@ -20,16 +19,14 @@ public class CraftCommand implements IPluginCommand {
                 context.getSender().hasPermission("tweaks.*") ||
                 context.getSender().hasPermission("tweaks.craft")
         )
-        .then(Commands.argument("name", StringArgumentType.string())
-            .executes(context -> {
-                Entity executor = context.getSource().getExecutor();
-                if (executor instanceof Player player) {
-                    player.openInventory(MenuType.CRAFTING.builder().build(player));
-                }
+        .executes(context -> {
+            Entity executor = context.getSource().getExecutor();
+            if (executor instanceof Player player) {
+                player.openInventory(MenuType.CRAFTING.builder().build(player));
+            }
 
-                return Command.SINGLE_SUCCESS;
-            })
-        )
+            return Command.SINGLE_SUCCESS;
+        })
         .build();
 
     @Override
